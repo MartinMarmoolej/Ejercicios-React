@@ -6,7 +6,8 @@ import './style.css'
 //import './bases/05-functions';
 //import './bases/06-obj-destructuring';
 //import './bases/07-array-destructuring';
-import './bases/08-imp-exp';
+//import './bases/08-imp-exp';
+import './bases/10-fetch-api';
 
 // import { Owner } from './data/heroes.data';
 // import { getHeroesByOwner } from './bases/08-imp-exp';
