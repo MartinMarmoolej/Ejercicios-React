@@ -1,2 +1,2 @@
-# Ejercicios-React
-Ejercicios de curso de React
+# Reforzamiento (Typescript y Javascript)
+Ejercicios Typescript y Javascript
